@@ -1,0 +1,11 @@
+{
+  "identifier": "turbopress-de-turbopress-hosting-mcp",
+  "name": "turbopress Hosting",
+  "version": "1.0.0",
+  "author": "turbopress",
+  "authorUrl": "https://turbopress.de/",
+  "homepage": "https://turbopress.de/",
+  "cloudEndpoint": "https://mcp.turbopress.de/mcp",
+  "description": "Official remote MCP server of turbopress, managed WordPress and web hosting from Germany. Check and manage site health, WordPress updates and backups, domains, DNS, SSL, mailboxes, databases, invoices and support tickets from Claude, ChatGPT or any MCP client.",
+  "tags": ["hosting", "wordpress", "webhosting", "dns", "ssl", "email"]
+}
