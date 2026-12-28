@@ -1,6 +1,6 @@
 # turbopress Hosting MCP Server
 
-Official remote MCP server of [turbopress](https://turbopress.io/), managed WordPress and web hosting from Germany. It connects your turbopress customer account to Claude, ChatGPT and any other MCP client, so you can check and manage your hosting in plain language.
+Official remote MCP server of [turbopress](https://turbopress.io/en/), managed WordPress and web hosting from Germany. It connects your turbopress customer account to Claude, ChatGPT and any other MCP client, so you can check and manage your hosting in plain language.
 
 This repository contains the documentation. The server is hosted by turbopress, there is nothing to install.
 
@@ -21,7 +21,7 @@ This repository contains the documentation. The server is hosted by turbopress, 
 - **Email:** create and manage mailboxes
 - **Databases and FTP:** create databases and manage access
 - **Invoices and support:** view invoices, open and answer tickets
-- **AI Launch:** publish websites built with Claude or ChatGPT ([AI Launch plan](https://turbopress.io/ai-launch/) required)
+- **AI Launch:** publish websites built with Claude or ChatGPT ([AI Launch plan](https://turbopress.io/en/ai-launch/) required)
 
 Example prompts:
 
@@ -76,20 +76,20 @@ The exact format depends on the client.
 
 ## Requirements
 
-A turbopress hosting account. You can [test turbopress free for 14 days](https://turbopress.io/).
+A turbopress hosting account. You can [test turbopress free for 14 days](https://turbopress.io/en/).
 
 ## Links
 
-- [Managed WordPress hosting](https://turbopress.io/wordpress-hosting/)
-- [Build a website with Claude](https://turbopress.io/website-mit-claude-erstellen/) (German)
-- [turbopress AI](https://turbopress.io/ki-tools/) (German)
-- [turbopress API](https://turbopress.io/api/)
+- [Managed WordPress hosting](https://turbopress.io/en/wordpress-hosting/)
+- [Build a website with Claude](https://turbopress.io/en/build-website-with-claude/) (German)
+- [turbopress AI](https://turbopress.io/en/ai-hosting-tools/) (German)
+- [turbopress API](https://turbopress.io/en/hosting-api/)
 - [Full MCP documentation](https://panel.turbopress.io/knowledgebase/168/) (German)
 
 ## Support
 
-Please open a ticket in the [customer panel](https://panel.turbopress.io/) or use the [contact page](https://turbopress.io/kontakt/). Never post tokens or passwords in GitHub issues.
+Please open a ticket in the [customer panel](https://panel.turbopress.io/) or use the [contact page](https://turbopress.io/en/contact/). Never post tokens or passwords in GitHub issues.
 
 ---
 
-turbopress GmbH, Dresden, Germany · [turbopress.io](https://turbopress.io/) · [Imprint](https://turbopress.io/impressum/)
+turbopress GmbH, Dresden, Germany · [turbopress.io](https://turbopress.io/en/) · [Imprint](https://turbopress.io/en/legal-notice/)
