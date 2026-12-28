@@ -6,7 +6,7 @@ This repository contains the documentation. The server is hosted by turbopress, 
 
 | | |
 |---|---|
-| Endpoint | `https://mcp.turbopress.de/mcp` |
+| Endpoint | `https://mcp.turbopress.io/mcp` |
 | Transport | Streamable HTTP |
 | Authentication | OAuth (turbopress customer login) or bearer token |
 | Registry name | `de.turbopress/hosting` |
@@ -42,22 +42,22 @@ Install the official turbopress plugin from the ChatGPT plugin page and approve 
 
 ### Claude Code
 
-Create a token in the [customer panel](https://panel.turbopress.de/) under "KI-Zugriff", then run:
+Create a token in the [customer panel](https://panel.turbopress.io/) under "KI-Zugriff", then run:
 
 ```bash
-claude mcp add --transport http turbopress https://mcp.turbopress.de/mcp \
+claude mcp add --transport http turbopress https://mcp.turbopress.io/mcp \
   --header "Authorization: Bearer YOUR_TOKEN"
 ```
 
 ### Other MCP clients
 
-Add a remote server with the URL `https://mcp.turbopress.de/mcp` and sign in with your turbopress account. For clients that use a JSON configuration:
+Add a remote server with the URL `https://mcp.turbopress.io/mcp` and sign in with your turbopress account. For clients that use a JSON configuration:
 
 ```json
 {
   "mcpServers": {
     "turbopress": {
-      "url": "https://mcp.turbopress.de/mcp"
+      "url": "https://mcp.turbopress.io/mcp"
     }
   }
 }
@@ -84,11 +84,11 @@ A turbopress hosting account. You can [test turbopress free for 14 days](https:/
 - [Build a website with Claude](https://turbopress.io/website-mit-claude-erstellen/) (German)
 - [turbopress AI](https://turbopress.io/ki-tools/) (German)
 - [turbopress API](https://turbopress.io/api/)
-- [Full MCP documentation](https://panel.turbopress.de/knowledgebase/168/) (German)
+- [Full MCP documentation](https://panel.turbopress.io/knowledgebase/168/) (German)
 
 ## Support
 
-Please open a ticket in the [customer panel](https://panel.turbopress.de/) or use the [contact page](https://turbopress.io/kontakt/). Never post tokens or passwords in GitHub issues.
+Please open a ticket in the [customer panel](https://panel.turbopress.io/) or use the [contact page](https://turbopress.io/kontakt/). Never post tokens or passwords in GitHub issues.
 
 ---
 
