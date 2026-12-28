@@ -4,7 +4,7 @@
   "title": "turbopress Hosting",
   "description": "Manage turbopress hosting from Claude or ChatGPT: site health, domains, mail, SSL and AI Launch.",
   "version": "1.0.0",
-  "websiteUrl": "https://turbopress.de/",
+  "websiteUrl": "https://turbopress.io/",
   "remotes": [
     {
       "type": "streamable-http",
