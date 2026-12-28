@@ -2,7 +2,7 @@
   "mcpServers": {
     "turbopress": {
       "type": "http",
-      "url": "https://mcp.turbopress.de/mcp"
+      "url": "https://mcp.turbopress.io/mcp"
     }
   }
 }
