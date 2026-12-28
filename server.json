@@ -3,12 +3,12 @@
   "name": "de.turbopress/hosting",
   "title": "turbopress Hosting",
   "description": "Manage turbopress hosting from Claude or ChatGPT: site health, domains, mail, SSL and AI Launch.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://turbopress.io/",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.turbopress.de/mcp"
+      "url": "https://mcp.turbopress.io/mcp"
     }
   ]
 }
